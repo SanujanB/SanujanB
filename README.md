@@ -1,27 +1,44 @@
-# 🔐 Sanujan Baskaran | Cyber Security Undergradute
+# 🔐 Sanujan Baskaran | Cyber Security Undergraduate
 
 <h1 align="center">Hi, I'm Sanujan Baskaran 👋</h1>
 
 <p align="center">
-  <b>Cyber Security Undergraduate at SLIIT · Sri Lanka</b><br/>
+  <b>Cyber Security Undergraduate at SLIIT | Aspiring Cyber Security Professional</b>
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanub09">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://sanujanb.github.io/sanujan-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:sanujan.b09@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
 
-I'm a third-year **Cyber Security undergraduate at the Sri Lanka Institute of Information Technology (SLIIT)**, expected to graduate in 2027.
+I'm a third-year **Cyber Security undergraduate at the Sri Lanka Institute of Information Technology (SLIIT)**, with an expected graduation year of 2027.
 
-I'm passionate about cybersecurity, particularly **application security, network security, vulnerability assessment, and ethical hacking**. I enjoy identifying security weaknesses, analysing potential threats, and recommending practical security controls.
+I am passionate about cybersecurity, particularly **application security, network defence, vulnerability assessment, ethical hacking, and digital forensics**.
 
-Through academic projects and hands-on lab exercises, I have gained experience in:
+I enjoy identifying security weaknesses, analysing potential threats, understanding attack techniques, and implementing practical security controls.
 
-- Web application threat modelling using STRIDE.
-- Network access control configuration and testing.
+Through academic projects and hands-on lab exercises, I have developed experience in:
+
+- Web application threat modelling using the STRIDE methodology.
+- Network security configuration and Access Control Lists (ACLs).
 - Network traffic analysis and service discovery.
 - TCP socket programming and server-side logging.
-- Security challenge design involving cryptography and steganography.
+- Cryptography and steganography-based CTF challenge development.
 
-I'm currently looking for opportunities to develop my technical skills and gain practical experience through a **Cyber Security Internship**.
+I am actively seeking a **Cyber Security Internship** where I can apply my academic knowledge, strengthen my technical capabilities, and gain practical industry experience.
+
+---
 
 ## 🛡️ Cyber Security Skills
 
@@ -32,9 +49,11 @@ I'm currently looking for opportunities to develop my technical skills and gain 
 | Network Analysis | Wireshark, Nmap, Packet Capture, Service Discovery |
 | Penetration Testing | Metasploit, Vulnerability Testing in Lab Environments |
 | Linux & Systems | Kali Linux, TCP Sockets, POSIX Threads, Server Logging |
-| Cryptography | Cryptography Fundamentals, CTF Challenge Design |
+| Cryptography | Cryptography Fundamentals, Steganography, CTF Challenges |
 | Programming | C, Python, Java, JavaScript |
 | Web & Database | React, Node.js, Spring Boot, MySQL |
+
+---
 
 ## 🧰 Security Tools & Technologies
 
@@ -52,9 +71,11 @@ I'm currently looking for opportunities to develop my technical skills and gain 
 - **Kali Linux** — Security testing and Linux-based security labs.
 - **Wireshark** — Network packet capture and traffic analysis.
 - **Nmap** — Network scanning and service discovery.
-- **Metasploit** — Exploitation and vulnerability testing in lab environments.
+- **Metasploit** — Exploitation and vulnerability testing in controlled lab environments.
 - **Cisco Packet Tracer** — Network simulation and access control configuration.
-- **OWASP NodeGoat** — Web application security and threat modelling practice.
+- **OWASP NodeGoat** — Web application security testing and threat modelling practice.
+
+---
 
 ## 💻 Technical Stack
 
@@ -62,72 +83,74 @@ I'm currently looking for opportunities to develop my technical skills and gain 
   <img src="https://skillicons.dev/icons?i=linux,python,c,java,js,react,nodejs,spring,mysql,git,github" />
 </p>
 
+---
+
 ## 🚀 Featured Cyber Security Projects
 
 ### 🔐 1. DevSecOps Threat Modelling — OWASP NodeGoat
 
-Threat modelling of a deliberately vulnerable web application.
+Performed threat modelling on a deliberately vulnerable web application.
 
-**My Contributions**
-- Mapped user data flow between the browser, application, and database to identify trust boundaries.
-- Assessed five security threats using the STRIDE methodology.
-- Recommended security controls for identified threats, including hashing stored passwords.
+**Key Contributions:**
+- Mapped data flows between the browser, application, and database to identify trust boundaries.
+- Identified and assessed five potential security threats using the STRIDE methodology.
+- Recommended security controls to mitigate identified threats, including secure password storage practices.
 
 **Technologies:** `Node.js` `OWASP NodeGoat` `STRIDE` `Threat Modelling`
 
-🔗 **Repository:** [View Project](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
+🔗 [**View Project Repository**](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
 
 ### 🌐 2. Banking Network Security — Cisco Packet Tracer
 
-Designed and tested access control configurations in a simulated banking network.
+Designed and tested network access control configurations in a simulated banking environment.
 
-**My Contributions**
+**Key Contributions:**
 - Configured and tested an extended ACL to prevent guest traffic from accessing simulated core banking systems.
 - Applied a standard ACL to restrict router access.
-- Verified that only the designated management PC could log in to the router.
+- Verified that only the designated management PC could access the router.
 
 **Technologies:** `Cisco Packet Tracer` `Network Security` `Extended ACLs` `Standard ACLs`
 
-### 🚩 3. CipherNest — Capture the Flag Challenge Design
+### 🚩 3. CipherNest — Capture The Flag Challenge Design
 
-Collaborated on designing a six-challenge Capture The Flag (CTF) project.
+Collaborated on developing a six-challenge Capture The Flag (CTF) project.
 
-**My Contributions**
-- Designed three challenges covering image steganography, web authentication, and cryptography.
+**Key Contributions:**
+- Designed three challenges involving image steganography, web authentication, and cryptography.
 - Developed hints to guide participants through the challenges.
-- Defined answer verification methods for the challenges.
+- Defined answer verification methods for each challenge.
 
 **Technologies:** `Steganography` `Web Authentication` `Cryptography` `CTF`
 
-🔗 **Repository:** [View Project](https://github.com/prabhawathi-b/CipherNest_CTFbox)
+🔗 [**View Project Repository**](https://github.com/prabhawathi-b/CipherNest_CTFbox)
 
 ### 💬 4. TCP Game and Chat Servers — C & Kali Linux
 
 Developed TCP-based server applications using C programming.
 
-**My Contributions**
+**Key Contributions:**
 - Built a multiplayer mathematics game server using TCP sockets.
 - Developed a multithreaded chat server using POSIX threads.
 - Tested the game server with three clients.
-- Verified that the chat server successfully logged incoming messages.
+- Verified server-side logging of incoming chat messages.
 
 **Technologies:** `C` `TCP Sockets` `POSIX Threads` `Kali Linux`
 
-🔗 **Repository:** [View Project](https://github.com/SanujanB/IE2102_GameServer_Submission)
+🔗 [**View Project Repository**](https://github.com/SanujanB/IE2102_GameServer_Submission)
+
+---
 
 ## 🎓 Education
 
-**Sri Lanka Institute of Information Technology (SLIIT)**  
-Cyber Security Undergraduate  
-Expected Graduation: 2027
+**Sri Lanka Institute of Information Technology (SLIIT)**
 
-## 🌍 Languages
+- Programme: Cyber Security Undergraduate
+- Expected Graduation: 2027
+- Location: Sri Lanka
 
-- English
-- Tamil
-- Sinhala
+---
 
-## 📊 GitHub
+## 📊 GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanujanB&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -138,17 +161,27 @@ Expected Graduation: 2027
   <img src="https://streak-stats.demolab.com?user=SanujanB&theme=tokyonight&hide_border=true" />
 </p>
 
+---
+
 ## 📬 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanub09"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:sanujan.b09@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/94755742616"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://www.instagram.com/shanu.b__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.facebook.com/share/19ipjkgimD/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sanub09">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://sanujanb.github.io/sanujan-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:sanujan.b09@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/94755742616">
+    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! ⭐<br/>
+  ⭐ Thanks for visiting my profile! ⭐
+  <br/>
   <b>Learning • Practising • Securing</b>
 </p>
