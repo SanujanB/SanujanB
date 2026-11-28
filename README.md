@@ -1,151 +1,161 @@
-# 👋 Hi, I'm Sanujan Baskaran
+# 🔐 Sanujan Baskaran | Cyber Security Undergradute
 
-### 🛡️ Cyber Security Undergraduate | Aspiring Cybersecurity Professional | Software Developer
+<h1 align="center">Hi, I'm Sanujan Baskaran 👋</h1>
 
-Welcome to my GitHub profile! 
+<p align="center">
+  <b>Cyber Security Undergraduate at SLIIT · Sri Lanka</b><br/>
+</p>
 
-I'm a third-year Cyber Security undergraduate at **Sri Lanka Institute of Information Technology (SLIIT)**, passionate about cybersecurity, network security, application security, and software development.
-
-I'm continuously learning and developing practical skills through academic projects, security challenges, and programming.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanub09"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sanujan.b09@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/SanujanB"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Third-year Cyber Security Undergraduate at SLIIT
-- 🔐 Interested in Cybersecurity, Network Security and Application Security
-- 💻 Programming with C, Python, Java and JavaScript
-- 🌐 Interested in Web Development and Secure Application Development
-- 🧪 Experience in STRIDE Threat Modelling and Risk Assessment
-- 🖥️ Familiar with Kali Linux and Cisco Packet Tracer
-- 🎯 Expected Graduation: 2027
-- 🚀 Always exploring new technologies and security concepts
+I'm a third-year **Cyber Security undergraduate at the Sri Lanka Institute of Information Technology (SLIIT)**, expected to graduate in 2027.
 
----
+I'm passionate about cybersecurity, particularly **application security, network security, vulnerability assessment, and ethical hacking**. I enjoy identifying security weaknesses, analysing potential threats, and recommending practical security controls.
 
-## 🛠️ Technical Skills
+Through academic projects and hands-on lab exercises, I have gained experience in:
 
-### 💻 Programming Languages
-- C
-- Python
-- Java
-- JavaScript
+- Web application threat modelling using STRIDE.
+- Network access control configuration and testing.
+- Network traffic analysis and service discovery.
+- TCP socket programming and server-side logging.
+- Security challenge design involving cryptography and steganography.
 
-### 🔐 Cybersecurity & Networking
-- Network Security
-- Application Security
-- STRIDE Threat Modelling
-- Risk Assessment
-- Cisco Packet Tracer
-- Router Access Control Lists (ACLs)
+I'm currently looking for opportunities to develop my technical skills and gain practical experience through a **Cyber Security Internship**.
 
-### ⚙️ Tools & Technologies
-- Kali Linux
-- MySQL
-- TCP Sockets
-- POSIX Threads
-- Server Logging
+## 🛡️ Cyber Security Skills
 
-### 🌐 Web Development & Frameworks
-- React
-- Node.js
-- Spring Boot
+| Security Domain | Skills & Technologies |
+|---|---|
+| Application Security | STRIDE Threat Modelling, Risk Assessment, OWASP NodeGoat |
+| Network Security | Cisco Packet Tracer, Router ACLs, Network Access Control |
+| Network Analysis | Wireshark, Nmap, Packet Capture, Service Discovery |
+| Penetration Testing | Metasploit, Vulnerability Testing in Lab Environments |
+| Linux & Systems | Kali Linux, TCP Sockets, POSIX Threads, Server Logging |
+| Cryptography | Cryptography Fundamentals, CTF Challenge Design |
+| Programming | C, Python, Java, JavaScript |
+| Web & Database | React, Node.js, Spring Boot, MySQL |
 
----
+## 🧰 Security Tools & Technologies
 
-## 🚀 Academic Projects
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Metasploit-2596D1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+</p>
 
-### 1. DevSecOps Threat Modelling – OWASP NodeGoat
+### Tools I Work With
 
-**Technologies:** Node.js, OWASP NodeGoat, STRIDE
+- **Kali Linux** — Security testing and Linux-based security labs.
+- **Wireshark** — Network packet capture and traffic analysis.
+- **Nmap** — Network scanning and service discovery.
+- **Metasploit** — Exploitation and vulnerability testing in lab environments.
+- **Cisco Packet Tracer** — Network simulation and access control configuration.
+- **OWASP NodeGoat** — Web application security and threat modelling practice.
 
-- Mapped data flow between browser, application and database.
-- Identified trust boundaries.
-- Assessed five security threats using STRIDE.
-- Recommended security controls, including password hashing.
+## 💻 Technical Stack
 
-🔗 [View GitHub Repository](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,python,c,java,js,react,nodejs,spring,mysql,git,github" />
+</p>
 
-### 2. Banking Network Security – Cisco Packet Tracer
+## 🚀 Featured Cyber Security Projects
 
-**Technologies:** Cisco Packet Tracer, Network Security, ACL
+### 🔐 1. DevSecOps Threat Modelling — OWASP NodeGoat
 
-- Configured and tested an Extended Access Control List (ACL).
-- Restricted guest traffic from accessing simulated core banking systems.
-- Applied a Standard ACL.
-- Verified that only the designated management PC could access the router.
+Threat modelling of a deliberately vulnerable web application.
 
-### 3. CipherNest – Capture The Flag Challenge Design
+**My Contributions**
+- Mapped user data flow between the browser, application, and database to identify trust boundaries.
+- Assessed five security threats using the STRIDE methodology.
+- Recommended security controls for identified threats, including hashing stored passwords.
 
-**Topics:** Image Steganography, Web Authentication, Cryptography
+**Technologies:** `Node.js` `OWASP NodeGoat` `STRIDE` `Threat Modelling`
 
-- Designed three out of six cybersecurity challenges.
-- Covered image steganography, web authentication and cryptography.
-- Created hints for each challenge.
-- Defined methods to verify participants' answers.
+🔗 **Repository:** [View Project](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
 
-🔗 [View GitHub Repository](https://github.com/prabhawathi-b/CipherNest_CTFbox)
+### 🌐 2. Banking Network Security — Cisco Packet Tracer
 
-### 4. TCP Game and Chat Servers
+Designed and tested access control configurations in a simulated banking network.
 
-**Technologies:** C, TCP Sockets, POSIX Threads, Kali Linux
+**My Contributions**
+- Configured and tested an extended ACL to prevent guest traffic from accessing simulated core banking systems.
+- Applied a standard ACL to restrict router access.
+- Verified that only the designated management PC could log in to the router.
 
-- Developed a multiplayer mathematics game server.
-- Built a multithreaded chat server using TCP sockets in C.
-- Tested the game with three clients.
-- Verified incoming message logging in the chat server.
+**Technologies:** `Cisco Packet Tracer` `Network Security` `Extended ACLs` `Standard ACLs`
 
-🔗 [View GitHub Repository](https://github.com/SanujanB/IE2102_GameServer_Submission)
+### 🚩 3. CipherNest — Capture the Flag Challenge Design
 
----
+Collaborated on designing a six-challenge Capture The Flag (CTF) project.
+
+**My Contributions**
+- Designed three challenges covering image steganography, web authentication, and cryptography.
+- Developed hints to guide participants through the challenges.
+- Defined answer verification methods for the challenges.
+
+**Technologies:** `Steganography` `Web Authentication` `Cryptography` `CTF`
+
+🔗 **Repository:** [View Project](https://github.com/prabhawathi-b/CipherNest_CTFbox)
+
+### 💬 4. TCP Game and Chat Servers — C & Kali Linux
+
+Developed TCP-based server applications using C programming.
+
+**My Contributions**
+- Built a multiplayer mathematics game server using TCP sockets.
+- Developed a multithreaded chat server using POSIX threads.
+- Tested the game server with three clients.
+- Verified that the chat server successfully logged incoming messages.
+
+**Technologies:** `C` `TCP Sockets` `POSIX Threads` `Kali Linux`
+
+🔗 **Repository:** [View Project](https://github.com/SanujanB/IE2102_GameServer_Submission)
 
 ## 🎓 Education
 
-### Sri Lanka Institute of Information Technology (SLIIT)
-**Cyber Security Undergraduate**
-
+**Sri Lanka Institute of Information Technology (SLIIT)**  
+Cyber Security Undergraduate  
 Expected Graduation: 2027
-
-### SVIAS – Eastern University, Sri Lanka
-**Certificate in English for Creative Communication**
-
-Completed: 2023
-
----
 
 ## 🌍 Languages
 
-- English (British English)
+- English
 - Tamil
 - Sinhala
 
----
-
 ## 📊 GitHub
 
-- 💻 Explore my repositories and academic projects.
-- 🔍 Interested in cybersecurity and software development.
-- 🚀 Continuously learning and improving my technical skills.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanujanB&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanujanB&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-🔗 [Visit My GitHub Profile](https://github.com/SanujanB)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SanujanB&theme=tokyonight&hide_border=true" />
+</p>
 
----
+## 📬 Connect With Me
 
-## 🤝 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/sanub09"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:sanujan.b09@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://wa.me/94755742616"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://www.instagram.com/shanu.b__/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.facebook.com/share/19ipjkgimD/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+</p>
 
-I'm always interested in connecting with fellow developers, cybersecurity enthusiasts, and technology professionals.
-
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sanub09/)
-- 📸 **Instagram:** [@shanu.b__](https://www.instagram.com/shanu.b__/)
-- 📘 **Facebook:** [My Facebook Profile](https://www.facebook.com/share/19ipjkgimD/)
-- 💻 **GitHub:** [SanujanB](https://github.com/SanujanB)
-- 📧 **Email:** [sanujan.b09@gmail.com](mailto:sanujan.b09@gmail.com)
-- 📱 **WhatsApp:** [+94 75 574 2616](https://wa.me/94755742616)
-
-📍 Colombo, Sri Lanka
-
----
-
-⭐ **"Learn continuously. Build confidently. Secure the digital world."**
-
-Thank you for visiting my profile! 😊
+<p align="center">
+  ⭐ Thanks for visiting my profile! ⭐<br/>
+  <b>Learning • Practising • Securing</b>
+</p>
