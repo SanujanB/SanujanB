@@ -1,12 +1,20 @@
+
 # 🔐 Sanujan Baskaran | Cyber Security Undergraduate
 
-\<h1 align="center">Hi, I'm Sanujan Baskaran 👋\</h1>
+<div align="center">
 
-\<h3 align="center">Cyber Security Undergraduate | Aspiring Security Analyst | Security Enthusiast\</h3>
+# Hi, I'm Sanujan Baskaran 👋
 
-\<p align="center">   \<b>Building practical cybersecurity skills through security labs, academic projects, and hands-on technical learning.\</b> \</p>
+### Cyber Security Undergraduate | Aspiring Security Analyst | Security Enthusiast
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/sanub09](https://www.linkedin.com/in/sanub09)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://sanujanb.github.io/sanujan-portfolio/](https://sanujanb.github.io/sanujan-portfolio/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:sanujan.b09\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://wa.me/94755742616](https://wa.me/94755742616)">     \<img src="[https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />   \</a> \</p>
+**Building practical cybersecurity skills through security labs, academic projects, and hands-on technical learning.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanub09)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sanujanb.github.io/sanujan-portfolio/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanujan.b09@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94755742616)
+
+</div>
 
 ---
 
@@ -36,25 +44,37 @@ I am continuously improving my technical knowledge through hands-on practice and
 
 ## 🛡️ Cyber Security Competencies
 
-| Domain               | Skills & Technologies                                         |
-| -------------------- | ------------------------------------------------------------- |
-| Security Operations  | Wazuh, Security Alert Analysis, Endpoint Monitoring Concepts  |
-| Application Security | OWASP NodeGoat, STRIDE Threat Modelling, Risk Assessment      |
-| Network Security     | Cisco Packet Tracer, Standard ACLs, Extended ACLs             |
-| Network Analysis     | Wireshark, Nmap, Packet Capture, Service Discovery            |
-| Penetration Testing  | Kali Linux, Burp Suite, Metasploit, Controlled Lab Testing    |
-| Linux & Systems      | Linux Administration Fundamentals, TCP Sockets, POSIX Threads |
-| Threat Analysis      | MITRE ATT&CK, Security Event Investigation                    |
-| Cryptography         | Cryptography Fundamentals, Steganography, CTF Challenges      |
-| Programming          | C, Python, Java, JavaScript                                   |
-| Web & Database       | React, Node.js, Spring Boot, MySQL                            |
-| Development Tools    | Git, GitHub, Visual Studio Code                               |
+| Domain | Skills & Technologies |
+|:---|:---|
+| Security Operations | Wazuh, Security Alert Analysis, Endpoint Monitoring Concepts |
+| Application Security | OWASP NodeGoat, STRIDE Threat Modelling, Risk Assessment |
+| Network Security | Cisco Packet Tracer, Standard ACLs, Extended ACLs |
+| Network Analysis | Wireshark, Nmap, Packet Capture, Service Discovery |
+| Penetration Testing | Kali Linux, Burp Suite, Metasploit, Controlled Lab Testing |
+| Linux & Systems | Linux Administration Fundamentals, TCP Sockets, POSIX Threads |
+| Threat Analysis | MITRE ATT&CK, Security Event Investigation |
+| Cryptography | Cryptography Fundamentals, Steganography, CTF Challenges |
+| Programming | C, Python, Java, JavaScript |
+| Web & Database | React, Node.js, Spring Boot, MySQL |
+| Development Tools | Git, GitHub, Visual Studio Code |
 
 ---
 
 ## 🧰 Security Tools & Technologies
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge\&logo=wazuh\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Metasploit-2596D1?style=for-the-badge](https://img.shields.io/badge/Metasploit-2596D1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
+<div align="center">
+
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596D1?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ### Tools & Practical Applications
 
@@ -71,9 +91,11 @@ I am continuously improving my technical knowledge through hands-on practice and
 
 ## 💻 Technical Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,python,c,java,js,react,nodejs,spring,mysql,git,github,vscode](https://skillicons.dev/icons?i=linux,python,c,java,js,react,nodejs,spring,mysql,git,github,vscode)" />
-\</p>
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=linux,python,c,java,js,react,nodejs,spring,mysql,git,github,vscode)](https://skillicons.dev)
+
+</div>
 
 ---
 
@@ -96,9 +118,8 @@ Developed a browser-based Mini SOC Dashboard to visualize, filter, and investiga
 
 **Project Links:**
 
-🔗 [Live Dashboard](https://sanujanb.github.io/sentinel-desk-wazuh-mini-soc-dashboard/)
-
-🔗 [GitHub Repository](https://github.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard)
+- 🔗 [Live Dashboard](https://sanujanb.github.io/sentinel-desk-wazuh-mini-soc-dashboard/)
+- 💻 [Repository](https://github.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard)
 
 ---
 
@@ -115,7 +136,7 @@ Performed security threat modelling on a deliberately vulnerable web application
 - Evaluated potential security weaknesses within application components.
 - Recommended appropriate security controls, including secure password storage practices.
 
-🔗 [GitHub Repository](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
+🔗 [Repository](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
 
 ---
 
@@ -147,7 +168,7 @@ Collaborated on developing a six-challenge Capture The Flag (CTF) project focuse
 - Defined answer verification methods for the challenges.
 - Contributed to the challenge design and testing process.
 
-🔗 [GitHub Repository](https://github.com/prabhawathi-b/CipherNest_CTFbox)
+🔗 [Repository](https://github.com/prabhawathi-b/CipherNest_CTFbox)
 
 ---
 
@@ -164,7 +185,7 @@ Developed TCP-based server applications as part of a network programming project
 - Tested the game server with three client connections.
 - Implemented and verified server-side logging of incoming chat messages.
 
-🔗 [GitHub Repository](https://github.com/SanujanB/IE2102_GameServer_Submission)
+🔗 [Repository](https://github.com/SanujanB/IE2102_GameServer_Submission)
 
 ---
 
@@ -196,14 +217,17 @@ Continuously strengthening cybersecurity fundamentals through practical exercise
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SanujanB&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SanujanB\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanujanB&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SanujanB\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=SanujanB&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SanujanB\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SanujanB&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanujanB&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=SanujanB&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
 
 ---
 
@@ -211,25 +235,22 @@ Continuously strengthening cybersecurity fundamentals through practical exercise
 
 I am interested in connecting with cybersecurity professionals, fellow students, recruiters, and technology enthusiasts.
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/sanub09](https://www.linkedin.com/in/sanub09)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://sanujanb.github.io/sanujan-portfolio/](https://sanujanb.github.io/sanujan-portfolio/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:sanujan.b09\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://wa.me/94755742616](https://wa.me/94755742616)">
-&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<b>⭐ Learning • Practising • Analysing • Securing ⭐\</b>
-\</p>
+### Connect With Me
 
-\<p align="center">
-&#x20; Thank you for visiting my GitHub profile!
-\</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanub09)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sanujanb.github.io/sanujan-portfolio/)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanujan.b09@gmail.com)
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94755742616)
+
+<br/>
+
+**⭐ Learning • Practising • Analysing • Securing ⭐**
+
+Thank you for visiting my GitHub profile! 👋
+
+</div>
