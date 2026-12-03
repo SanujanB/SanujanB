@@ -212,7 +212,12 @@ Developed a concurrent multiplayer mathematical game server and a multithreaded 
 
 BSc (Hons) in Cyber Security
 
-Expected Graduation: 2027
+Expected Graduation: 2028
+
+
+**Certificate in English for Creative Communication**
+
+SVIAS, Eastern University, Sri Lanka · 2023
 
 ---
 
