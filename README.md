@@ -1,15 +1,17 @@
 <div align="center">
 
-# Sanujan Baskaran
+# 🔐 Sanujan Baskaran
 
 ### Cyber Security Undergraduate · SOC & Blue Team Focus
 
-Third-year BSc (Hons) Cyber Security student at SLIIT, graduating 2027.
-Building hands-on skills in security monitoring, network defence, and application security.
+**SLIIT · Expected Graduation 2028**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanub09)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://sanujanb.github.io/sanujan-portfolio/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sanujan.b09@gmail.com)
+Building practical skills in security monitoring, network defence, and application security through academic projects and hands-on security labs.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanub09)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sanujanb.github.io/sanujan-portfolio/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanujan.b09@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94755742616)
 
 </div>
 
@@ -17,106 +19,120 @@ Building hands-on skills in security monitoring, network defence, and applicatio
 
 ## About
 
-I am a third-year Cyber Security undergraduate at the **Sri Lanka Institute of Information Technology (SLIIT)**. My focus is **security operations**: detecting, triaging, and investigating suspicious activity on endpoints and networks. I also work across application security, vulnerability assessment, and digital forensics.
+I am a Cyber Security undergraduate at the **Sri Lanka Institute of Information Technology (SLIIT)**, working towards an expected graduation in **2028**. My interests include Security Operations, SOC analysis, network defence, application security, vulnerability assessment, and digital forensics.
 
-I learn by building. My projects range from a Wazuh-based SOC dashboard and STRIDE threat models to ACL-secured network designs and multithreaded TCP servers written in C.
+I have practical academic and laboratory experience with security alert analysis, web application threat modelling, network access controls, and TCP client-server programming. I enjoy investigating how systems behave, identifying potential weaknesses, and understanding how appropriate security controls reduce risk.
 
-**Currently seeking:** Cyber Security Internship / Junior SOC Analyst opportunities.
-
----
+**Career objective:** Seeking a Cyber Security Internship or Junior SOC opportunity where I can apply my technical foundation, learn from experienced security teams, and develop into a capable cybersecurity professional.
 
 ## Core Skills
 
-| Area | Tools & Concepts |
+| Area | Tools and concepts |
 |:---|:---|
-| **Security Operations** | Wazuh, Sysmon, Windows Security Events, Alert Triage, MITRE ATT&CK |
-| **Network Security** | Cisco Packet Tracer, Standard & Extended ACLs, Wireshark, Nmap |
-| **Application Security** | OWASP NodeGoat, STRIDE Threat Modelling, Burp Suite, Risk Assessment |
-| **Offensive Fundamentals** | Kali Linux, Metasploit (controlled lab environments) |
-| **Systems & Programming** | Linux, C (TCP Sockets, POSIX Threads), Python, Java, JavaScript |
-| **Web & Data** | React, Node.js, Spring Boot, MySQL |
-| **Tooling** | Git, GitHub, VS Code |
+| Security Operations | Wazuh, security alert analysis, Windows Security Events, Sysmon concepts, MITRE ATT&CK |
+| Network Security | Cisco Packet Tracer, Standard ACLs, Extended ACLs |
+| Network Analysis | Wireshark, Nmap, packet capture, service discovery |
+| Application Security | OWASP NodeGoat, STRIDE threat modelling, risk assessment, Burp Suite |
+| Security Testing | Kali Linux, Metasploit, controlled and authorised lab testing |
+| Systems & Programming | Linux, C, TCP sockets, POSIX threads, Python, Java, JavaScript |
+| Web & Database | React, Node.js, Spring Boot, MySQL |
+| Development Tools | Git, GitHub, Visual Studio Code |
 
----
+## Tools & Technologies
+
+<div align="center">
+
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596D1?style=for-the-badge)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+
+</div>
 
 ## Featured Projects
 
-### Sentinel Desk: Wazuh Mini SOC Dashboard
-*Wazuh · Python · JavaScript · Sysmon · MITRE ATT&CK*
+### 1. Sentinel Desk — Wazuh Mini SOC Dashboard
 
-A browser-based dashboard for visualizing, filtering, and investigating exported Wazuh alerts.
+**Technologies:** Wazuh · Python · JavaScript · HTML · CSS · Sysmon · Windows Security Events · MITRE ATT&CK
 
-- Visualized **927** historical security alerts with High / Medium / Low severity filtering
-- Built an investigation view showing endpoint, process, and event details per alert
-- Mapped alerts to **MITRE ATT&CK** techniques for coverage visualization
-- Sanitized and anonymized the dataset before public release on GitHub Pages
+Developed a browser-based dashboard to visualise, filter, and investigate exported Wazuh security alerts.
 
-[Live Demo](https://sanujanb.github.io/sentinel-desk-wazuh-mini-soc-dashboard/) · [Source](https://github.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard)
+- Visualised **927 historical Wazuh alerts** with High, Medium, and Low severity filtering.
+- Created an investigation interface showing endpoint, process, and event information.
+- Visualised MITRE ATT&CK technique coverage.
+- Sanitised and anonymised the dataset before public release.
+- Published the dashboard using GitHub Pages.
 
----
+- [Live Dashboard](https://sanujanb.github.io/sentinel-desk-wazuh-mini-soc-dashboard/)
+- [Repository](https://github.com/SanujanB/sentinel-desk-wazuh-mini-soc-dashboard)
 
-### DevSecOps Threat Modelling: OWASP NodeGoat
-*Node.js · STRIDE · Threat Modelling · Risk Assessment*
+### 2. DevSecOps Threat Modelling — OWASP NodeGoat
 
-- Mapped application data flows and trust boundaries
-- Identified and assessed **five threats** using the STRIDE methodology
-- Recommended mitigations, including secure password storage
+**Technologies:** Node.js · OWASP NodeGoat · STRIDE · Threat Modelling · Risk Assessment
+
+- Mapped data flows between the browser, application, and database to identify trust boundaries.
+- Assessed **five threats** using STRIDE.
+- Recommended mitigation controls, including secure password-storage practices.
 
 [Repository](https://github.com/prabhawathi-b/ie3142-devsecops-nodegoat)
 
----
+### 3. Banking Network Security — Cisco Packet Tracer
 
-### Banking Network Security: Cisco Packet Tracer
-*Network Security · Standard ACLs · Extended ACLs*
+**Technologies:** Cisco Packet Tracer · Network Security · Standard ACLs · Extended ACLs
 
-- Used extended ACLs to block guest-network access to simulated core banking resources
-- Restricted router management access to a single designated management PC with standard ACLs
-- Tested and verified expected traffic-control behaviour
+- Configured and tested an extended ACL to block guest traffic from reaching simulated core banking systems.
+- Applied a standard ACL and verified that only the designated management PC could access the router.
 
----
+### 4. CipherNest — Capture The Flag Challenge Design
 
-### CipherNest: Capture The Flag Challenge Design
-*Steganography · Web Authentication · Cryptography*
+**Technologies:** Steganography · Web Authentication · Cryptography · CTF Design
 
-- Co-developed a six-challenge CTF; personally designed three (image steganography, web authentication, cryptography)
-- Wrote hints and defined answer-verification methods
+- Collaborated on a six-challenge CTF project and designed three challenges covering image steganography, web authentication, and cryptography.
+- Wrote challenge hints and defined answer-verification methods.
 
 [Repository](https://github.com/prabhawathi-b/CipherNest_CTFbox)
 
----
+### 5. TCP Game and Chat Servers
 
-### TCP Game & Chat Servers
-*C · TCP Sockets · POSIX Threads · Linux*
+**Technologies:** C · TCP Sockets · POSIX Threads · Kali Linux
 
-- Built a multiplayer maths game server over TCP sockets
-- Built a multithreaded chat server with verified server-side message logging
-- Tested the game server with three concurrent clients
+- Built a multiplayer mathematics game server using TCP sockets.
+- Developed a multithreaded chat server using POSIX threads.
+- Tested the game with three clients and verified server-side logging of incoming chat messages.
 
 [Repository](https://github.com/SanujanB/IE2102_GameServer_Submission)
 
----
+## Practical Cybersecurity Learning
 
-## Hands-On Practice
-
-- Home SOC lab: Wazuh monitoring and alert analysis
-- Windows endpoint events and Sysmon telemetry
-- Network discovery and traffic analysis in authorized lab environments
-- Web application security testing in authorized environments
-- Event classification and MITRE ATT&CK mapping
-
----
+- Wazuh security monitoring and alert investigation in a home SOC lab.
+- Windows endpoint events and Sysmon concepts.
+- Linux command-line operations and system administration fundamentals.
+- Network discovery and traffic analysis in authorised environments.
+- Web application security testing in controlled environments.
+- Security event classification and MITRE ATT&CK mapping.
 
 ## Education
 
-**Sri Lanka Institute of Information Technology (SLIIT)**
-Cyber Security · Third Year · Expected graduation 2027
+**Sri Lanka Institute of Information Technology (SLIIT)**  
+Cyber Security Undergraduate · Expected Graduation: **2028**
+
+**SVIAS, Eastern University, Sri Lanka**  
+Certificate in English for Creative Communication · 2023
+
+## Languages
+
+English (British English) · Tamil · Sinhala
 
 ---
 
 <div align="center">
 
-Open to connecting with security professionals, recruiters, and fellow learners.
+**Learning · Practising · Analysing · Securing**
 
-[LinkedIn](https://www.linkedin.com/in/sanub09) · [Portfolio](https://sanujanb.github.io/sanujan-portfolio/) · [Email](mailto:sanujan.b09@gmail.com)
+Thank you for visiting my GitHub profile.
 
 </div>
